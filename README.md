@@ -1,2 +1,1 @@
-# app-dev
-My first respository
+Add info about favorite series
